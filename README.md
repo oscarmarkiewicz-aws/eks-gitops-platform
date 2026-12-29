@@ -29,6 +29,7 @@ eks-gitops-platform/
 ├── docs/                   # Documentation per part
 │   └── screenshots/
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -60,3 +61,9 @@ eks-gitops-platform/
 
 - [terraform-aws-platform](https://github.com/oscarmarkiewicz-aws/terraform-aws-platform): AWS platform with custom Terraform modules, provides the shared state bucket
 - [aws-cicd-pipeline](https://github.com/oscarmarkiewicz-aws/aws-cicd-pipeline): CI/CD pipeline on AWS
+
+---
+
+## License
+
+[MIT](LICENSE)
