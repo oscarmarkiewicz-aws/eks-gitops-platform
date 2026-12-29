@@ -10,6 +10,9 @@ message: Hello from Kubernetes
 
 containerPort: 8080
 
+# Seconds a pod keeps serving after it is told to stop, so the load balancer can deregister it
+preStopSleepSeconds: 0
+
 service:
   type: ClusterIP
   port: 80

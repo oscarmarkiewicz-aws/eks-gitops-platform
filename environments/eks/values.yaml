@@ -6,6 +6,8 @@ image:
 
 message: Hello from GitOps
 
+preStopSleepSeconds: 20
+
 ingress:
   enabled: true
   className: alb
