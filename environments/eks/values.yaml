@@ -2,9 +2,9 @@ replicaCount: 2
 
 # image.repository is set in the ArgoCD Application, because the ECR URL contains the account ID
 image:
-  tag: "1.0.0"
+  tag: "1.1.0"
 
-message: Hello from EKS
+message: Hello from GitOps
 
 ingress:
   enabled: true
