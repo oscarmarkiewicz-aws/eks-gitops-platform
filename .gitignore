@@ -1,0 +1,14 @@
+# Obsidian
+.obsidian/
+
+# Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+
+# Node.js
+node_modules/
+
+# Helm packages
+*.tgz
