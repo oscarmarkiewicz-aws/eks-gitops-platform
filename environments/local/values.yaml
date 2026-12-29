@@ -1,0 +1,7 @@
+replicaCount: 2
+
+image:
+  repository: eks-gitops-app # Local image, no registry
+  tag: "1.0.0"
+
+message: Hello from Kubernetes
